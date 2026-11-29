@@ -833,7 +833,79 @@
 "odds": 126,
 "result": "HIT"
 }
+],
+"12": [
+{
+"player": "MattyMo",
+"leg": "milton 30+ rush yds",
+"type": "Rushing Yds",
+"odds": null,
+"result": "MISS"
+},
+{
+"player": "Baker",
+"leg": "mahomes 1.5+ tds",
+"type": "Passing TDs",
+"odds": null,
+"result": "MISS"
+},
+{
+"player": "Schmuke",
+"leg": "javonte williams td",
+"type": "Anytime TD",
+"odds": null,
+"result": "HIT"
+},
+{
+"player": "Andrew",
+"leg": "emmett johnson td",
+"type": "Anytime TD",
+"odds": null,
+"result": "HIT"
+},
+{
+"player": "Kuhlman",
+"leg": "allen td",
+"type": "Anytime TD",
+"odds": null,
+"result": "MISS"
+},
+{
+"player": "Jas",
+"leg": "gibbs td",
+"type": "Anytime TD",
+"odds": null,
+"result": "HIT"
+},
+{
+"player": "Niko",
+"leg": "Chiefs 2.5",
+"type": "Spread",
+"odds": null,
+"result": "MISS"
+},
+{
+"player": "Breezy",
+"leg": "chiefs/bills under",
+"type": "Game Total",
+"odds": null,
+"result": "HIT"
+},
+{
+"player": "Mike",
+"leg": "caleb williams 200+ yds",
+"type": "Passing Yds",
+"odds": null,
+"result": "HIT"
+},
+{
+"player": "Jones",
+"leg": "goff 200+ yds",
+"type": "Passing Yds",
+"odds": null,
+"result": "HIT"
+}
 ]
 },
-"updated": "2026-11-24"
+"updated": "2026-11-29"
 }
