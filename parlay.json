@@ -905,7 +905,79 @@
 "odds": null,
 "result": "HIT"
 }
+],
+"13": [
+{
+"player": "MattyMo",
+"leg": "Mccaffrey 4+ rec",
+"type": "Receptions",
+"odds": -178,
+"result": "HIT"
+},
+{
+"player": "Baker",
+"leg": "collins over 58.5",
+"type": "Receiving Yds",
+"odds": -113,
+"result": "MISS"
+},
+{
+"player": "Schmuke",
+"leg": "Bucky 90+ rush yds",
+"type": "Rushing Yds",
+"odds": -130,
+"result": "MISS"
+},
+{
+"player": "Andrew",
+"leg": "Goff over 256.5",
+"type": "Passing Yds",
+"odds": -113,
+"result": "HIT"
+},
+{
+"player": "Kuhlman",
+"leg": "Lions -6.5",
+"type": "Spread",
+"odds": -115,
+"result": "HIT"
+},
+{
+"player": "Jas",
+"leg": "Bijan TD",
+"type": "Anytime TD",
+"odds": -270,
+"result": "MISS"
+},
+{
+"player": "Niko",
+"leg": "Dolphins -16.5",
+"type": "Spread",
+"odds": 100,
+"result": "MISS"
+},
+{
+"player": "Breezy",
+"leg": "Texans -2.5",
+"type": "Spread",
+"odds": 100,
+"result": "MISS"
+},
+{
+"player": "Mike",
+"leg": "waddle 3+ receptions",
+"type": "Receptions",
+"odds": -230,
+"result": "HIT"
+},
+{
+"player": "Jones",
+"leg": "Bills ML",
+"type": "Moneyline",
+"odds": -480,
+"result": "MISS"
+}
 ]
 },
-"updated": "2026-11-29"
+"updated": "2026-12-08"
 }
