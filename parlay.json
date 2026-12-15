@@ -984,72 +984,72 @@
 "leg": "Jeanty 80+ rush/rec yds",
 "type": "Other",
 "odds": 114,
-"result": null
+"result": "HIT"
 },
 {
 "player": "Baker",
 "leg": "Kyren 25.5+ rush yds",
 "type": "Rushing Yds",
 "odds": -114,
-"result": null
+"result": "HIT"
 },
 {
 "player": "Schmuke",
 "leg": "Hubbard TD",
 "type": "Anytime TD",
 "odds": -195,
-"result": null
+"result": "HIT"
 },
 {
 "player": "Andrew",
 "leg": "Karlaftis Sack",
 "type": "Other",
 "odds": 106,
-"result": null
+"result": "HIT"
 },
 {
 "player": "Kuhlman",
 "leg": "JSN TD",
 "type": "Anytime TD",
 "odds": -120,
-"result": null
+"result": "HIT"
 },
 {
 "player": "Jas",
 "leg": "Bears",
 "type": "Moneyline",
 "odds": -2500,
-"result": null
+"result": "HIT"
 },
 {
 "player": "Niko",
 "leg": "Goff 250+ yeds",
 "type": "Passing Yds",
 "odds": -270,
-"result": null
+"result": "HIT"
 },
 {
 "player": "Breezy",
 "leg": "Walker TD",
 "type": "Anytime TD",
 "odds": -195,
-"result": null
+"result": "MISS"
 },
 {
 "player": "Mike",
 "leg": "Cook 100+YDS",
 "type": "Rushing Yds",
 "odds": -138,
-"result": null
+"result": "HIT"
 },
 {
 "player": "Jones",
 "leg": "Allen TD",
 "type": "Anytime TD",
 "odds": -160,
-"result": null
+"result": "HIT"
 }
 ]
 },
-"updated": "2026-12-13"
+"updated": "2026-12-15"
 }
