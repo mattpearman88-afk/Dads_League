@@ -1016,7 +1016,7 @@
 },
 {
 "player": "Jas",
-"leg": "Bears",
+"leg": "Bears ",
 "type": "Moneyline",
 "odds": -2500,
 "result": "HIT"
@@ -1121,7 +1121,79 @@
 "odds": 150,
 "result": "MISS"
 }
+],
+"16": [
+{
+"player": "MattyMo",
+"leg": "Pollard TD",
+"type": "Anytime TD",
+"odds": null,
+"result": null
+},
+{
+"player": "Baker",
+"leg": "cousins 175+ YDS",
+"type": "Passing Yds",
+"odds": null,
+"result": null
+},
+{
+"player": "Schmuke",
+"leg": "panthers -3",
+"type": "Spread",
+"odds": null,
+"result": "HIT"
+},
+{
+"player": "Andrew",
+"leg": "chiefs ml",
+"type": "Moneyline",
+"odds": null,
+"result": null
+},
+{
+"player": "Kuhlman",
+"leg": "Tucker TD",
+"type": "Anytime TD",
+"odds": null,
+"result": null
+},
+{
+"player": "Jas",
+"leg": "gibbs td",
+"type": "Anytime TD",
+"odds": null,
+"result": null
+},
+{
+"player": "Niko",
+"leg": "St. Brown TD",
+"type": "Anytime TD",
+"odds": null,
+"result": null
+},
+{
+"player": "Breezy",
+"leg": "Bengals -7.5",
+"type": "Spread",
+"odds": null,
+"result": "HIT"
+},
+{
+"player": "Mike",
+"leg": "caleb williams 240+ yds",
+"type": "Passing Yds",
+"odds": null,
+"result": "MISS"
+},
+{
+"player": "Jones",
+"leg": "Bears ML",
+"type": "Moneyline",
+"odds": null,
+"result": "HIT"
+}
 ]
 },
-"updated": "2026-12-22"
+"updated": "2026-12-27"
 }
