@@ -398,7 +398,9 @@ function render(L,P,H){
   function blurb(s){
     const id=s.id,o=[];
     const g=games.find(g=>g.w===lastWk&&(g.h===id||g.a===id));
-    const me=S[id][lastWk],op=S[O[id][lastWk]][lastWk],opn=T[O[id][lastWk]].name;
+    const me=S[id][lastWk];
+    if(O[id][lastWk]==null) return me!=null?`Week ${lastWk} bye.`:`Bye in week ${lastWk}.`;
+    const op=S[O[id][lastWk]][lastWk],opn=T[O[id][lastWk]].name;
     if(id===top[0]) o.push(`Week ${lastWk} high score (${f2(me)}).`);
     if(id===bot[0]) o.push(`Week ${lastWk} low score (${f2(me)}).`);
     if(Math.abs(me-op)<5) o.push(me>op?`Survived ${esc(opn)} by ${f2(me-op)}.`:`Lost to ${esc(opn)} by ${f2(op-me)}. Brutal.`);
@@ -413,11 +415,11 @@ function render(L,P,H){
   }
   function spark(id){
     const all=games.flatMap(g=>[g.hp,g.ap]),mn=Math.min(...all),mx=Math.max(...all);
-    const W=150,H=38,p=4,pts=weeks.map((w,i)=>[p+i*(W-2*p)/Math.max(1,weeks.length-1),H-p-((S[id][w]-mn)/(mx-mn))*(H-2*p)]);
+    const W=150,H=38,p=4,pw=weeks.filter(w=>S[id][w]!=null),pts=pw.map((w,i)=>[p+i*(W-2*p)/Math.max(1,pw.length-1),H-p-((S[id][w]-mn)/(mx-mn))*(H-2*p)]);
     const d=pts.map((q,i)=>(i?'L':'M')+q[0].toFixed(1)+' '+q[1].toFixed(1)).join(' ');
     const avg=all.reduce((a,b)=>a+b,0)/all.length, ay=H-p-((avg-mn)/(mx-mn))*(H-2*p);
     const e=pts[pts.length-1];
-    return `<svg class="spark" viewBox="0 0 ${W} ${H}" role="img" aria-label="Weekly scores: ${weeks.map(w=>f1(S[id][w])).join(', ')}"><line x1="0" x2="${W}" y1="${ay.toFixed(1)}" y2="${ay.toFixed(1)}" stroke="var(--line)" stroke-dasharray="3 3"/><path d="${d} L${e[0].toFixed(1)} ${H} L${pts[0][0].toFixed(1)} ${H} Z" fill="var(--accent)" fill-opacity=".12"/><path d="${d}" fill="none" stroke="var(--accent)" stroke-width="2" stroke-linejoin="round"/><circle cx="${e[0].toFixed(1)}" cy="${e[1].toFixed(1)}" r="3" fill="var(--accent)"/></svg>`;
+    return `<svg class="spark" viewBox="0 0 ${W} ${H}" role="img" aria-label="Weekly scores: ${pw.map(w=>f1(S[id][w])).join(', ')}"><line x1="0" x2="${W}" y1="${ay.toFixed(1)}" y2="${ay.toFixed(1)}" stroke="var(--line)" stroke-dasharray="3 3"/><path d="${d} L${e[0].toFixed(1)} ${H} L${pts[0][0].toFixed(1)} ${H} Z" fill="var(--accent)" fill-opacity=".12"/><path d="${d}" fill="none" stroke="var(--accent)" stroke-width="2" stroke-linejoin="round"/><circle cx="${e[0].toFixed(1)}" cy="${e[1].toFixed(1)}" r="3" fill="var(--accent)"/></svg>`;
   }
   $('#pr-sub').textContent=`After week ${lastWk}`;
   $('#pr').innerHTML=Object.values(cur).sort((a,b)=>a.prank-b.prank).map(s=>{
