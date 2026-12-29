@@ -1016,7 +1016,7 @@
 },
 {
 "player": "Jas",
-"leg": "Bears ",
+"leg": "Bears",
 "type": "Moneyline",
 "odds": -2500,
 "result": "HIT"
@@ -1128,14 +1128,14 @@
 "leg": "Pollard TD",
 "type": "Anytime TD",
 "odds": null,
-"result": null
+"result": "HIT"
 },
 {
 "player": "Baker",
 "leg": "cousins 175+ YDS",
 "type": "Passing Yds",
 "odds": null,
-"result": null
+"result": "HIT"
 },
 {
 "player": "Schmuke",
@@ -1149,28 +1149,28 @@
 "leg": "chiefs ml",
 "type": "Moneyline",
 "odds": null,
-"result": null
+"result": "HIT"
 },
 {
 "player": "Kuhlman",
 "leg": "Tucker TD",
 "type": "Anytime TD",
 "odds": null,
-"result": null
+"result": "HIT"
 },
 {
 "player": "Jas",
 "leg": "gibbs td",
 "type": "Anytime TD",
 "odds": null,
-"result": null
+"result": "HIT"
 },
 {
 "player": "Niko",
 "leg": "St. Brown TD",
 "type": "Anytime TD",
 "odds": null,
-"result": null
+"result": "MISS"
 },
 {
 "player": "Breezy",
@@ -1195,5 +1195,5 @@
 }
 ]
 },
-"updated": "2026-12-27"
+"updated": "2026-12-28"
 }
